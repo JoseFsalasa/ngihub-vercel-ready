@@ -1,0 +1,29 @@
+[
+  {
+    "id": "demo-001",
+    "vendedor": "Carlos Redondo",
+    "cliente": "Acme Corp",
+    "oportunidad": "Renovación Servidores 2025",
+    "avance": "Presupuesto enviado. A la espera de aprobación de finanzas.",
+    "source": "manual_setup",
+    "createdAt": "2025-09-15T14:09:20.987Z"
+  },
+  {
+    "id": "demo-002",
+    "vendedor": "Luis Lopez",
+    "cliente": "Tech Industries",
+    "oportunidad": "Soporte Premium Anual",
+    "avance": "Contrato firmado. Pasa a operaciones para la implementación.",
+    "source": "manual_setup",
+    "createdAt": "2025-09-15T14:09:20.987Z"
+  },
+  {
+    "id": "0cccb87a-356c-4330-ae6f-db85952bc336",
+    "vendedor": "Ana Fuentes",
+    "cliente": "Innovate Solutions",
+    "oportunidad": "Consultoría de Seguridad Cloud",
+    "avance": "Tenemos esta oportunidad pero tenemos que enviar un consultor para reunirse con claudio avendaño el miercoles 28 a las 3 pm punto para discutir en reunion semanal ",
+    "source": "tally_webhook_bookstack",
+    "createdAt": "2025-09-15T14:15:48.717Z"
+  }
+]
